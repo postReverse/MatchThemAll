@@ -29,6 +29,7 @@ public class MergeManager : MonoBehaviour
 
     private void OnMergeStarted(List<Item> items)
     {
+
         for (int i = 0; i < items.Count; i++)
         {
 
